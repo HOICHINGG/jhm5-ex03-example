@@ -120,3 +120,7 @@ declare namespace Cloudflare {
 	}
 }
 
+# git command
+git config --global user.name "hoichingg"
+git config --global user.email "hoichingg"
+
